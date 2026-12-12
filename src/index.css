@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #0f172a;
+    overflow-x: hidden;
+  }
+}
+
+.font-heading {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Cheerful Yellow, Blue & White Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fefce8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #facc15;
+  border-radius: 9999px;
+  border: 2px solid #fefce8;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2563eb;
+}
+
+/* Clean Warm White, Yellow & Blue Surfaces */
+.surface-card {
+  background: #ffffff;
+  border: 1px solid #fde68a;
+  box-shadow: 0 12px 32px -8px rgba(234, 179, 8, 0.12);
+}
+
+.surface-card-elevated {
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  box-shadow: 0 20px 45px -12px rgba(30, 58, 138, 0.14);
+}
